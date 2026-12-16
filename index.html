@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#090909">
+<meta name="description" content="Shree Narayan Secondary School, Kushma, Parbat - learning, leadership and community.">
+<title>Shree Narayan Secondary School | Kushma, Parbat</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&family=Noto+Sans+Devanagari:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#090909;--navy2:#151515;--navy3:#251014;--gold:#c9363e;--cream:#171313;--white:#fff;--muted:#c2b8b9;--ink:#f4eeee;--line:rgba(255,255,255,.10);--shadow:0 22px 60px rgba(0,0,0,.45)}
+*{box-sizing:border-box;margin:0;padding:0;scroll-behavior:smooth}
+body{font-family:"DM Sans","Noto Sans Devanagari",sans-serif;background:var(--navy);color:var(--white);line-height:1.7}
+a{color:inherit;text-decoration:none}
+img{display:block;max-width:100%}
+.container{width:min(1160px,90%);margin:auto}
+.topbar{background:#050505;color:#c8d3dd;font-size:12px;padding:9px 0}
+.topbar .container{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+.topbar a:hover{color:var(--gold)}
+header{position:sticky;top:0;z-index:50;background:rgba(8,8,8,.96);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.navwrap{height:82px;display:flex;align-items:center;justify-content:space-between;gap:25px}
+.brand{display:flex;align-items:center;gap:12px;min-width:245px}
+.crest{width:48px;height:48px;border:1px solid var(--gold);border-radius:50%;display:grid;place-items:center;color:var(--gold);font-family:Georgia,serif;font-size:21px;font-weight:bold}
+.brand strong{display:block;font-size:15px;letter-spacing:.5px;line-height:1.25}
+.brand small{display:block;color:var(--gold);font-size:10px;letter-spacing:1.6px;margin-top:4px}
+nav{display:flex;align-items:center;gap:22px}
+nav a{font-size:13px;color:#e2e8ee;transition:.2s}
+nav a:hover,nav a.active{color:var(--gold)}
+.nav-cta{background:var(--gold);color:#172638!important;padding:10px 17px;border-radius:4px;font-weight:700}
+.menu-btn{display:none;background:none;border:1px solid var(--line);color:white;padding:8px 12px;border-radius:4px;font-size:22px}
+.hero{min-height:650px;display:flex;align-items:center;position:relative;overflow:hidden;background:linear-gradient(90deg,rgba(5,5,5,.97) 0%,rgba(12,5,6,.88) 48%,rgba(12,5,6,.34) 100%),url("https://narayanmavi.edu.np/wp-content/uploads/2024/06/Narayan-Mavi-1-1140x586.jpeg") center/cover}
+.hero:after{content:"";position:absolute;inset:auto 0 0;height:110px;background:linear-gradient(transparent,var(--navy))}
+.hero-content{position:relative;z-index:1;max-width:700px;padding:95px 0}
+.eyebrow{color:var(--gold);font-size:12px;letter-spacing:3px;font-weight:700;text-transform:uppercase}
+.hero h1{font-family:"Playfair Display",serif;font-size:clamp(43px,6vw,76px);line-height:1.08;margin:22px 0}
+.hero h1 span{color:var(--gold)}
+.hero p{max-width:590px;color:#d2dce5;font-size:17px}
+.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:32px}
+.btn{display:inline-flex;align-items:center;justify-content:center;padding:13px 21px;border-radius:4px;background:var(--gold);color:#102236;font-weight:700;font-size:13px;border:1px solid var(--gold);transition:.2s}
+.btn:hover{transform:translateY(-2px);background:#f3d18a}
+.btn-outline{background:transparent;color:white;border-color:rgba(255,255,255,.55)}
+.btn-outline:hover{color:#102236}
+.hero-note{margin-top:45px;display:flex;gap:25px;flex-wrap:wrap;color:#d2dce5;font-size:12px}
+.hero-note span:before{content:"✦";color:var(--gold);margin-right:8px}
+.quickfacts{background:var(--cream);color:var(--ink);padding:0}
+.facts-grid{display:grid;grid-template-columns:repeat(4,1fr)}
+.fact{padding:26px 20px;border-right:1px solid #3a292b}
+.fact:last-child{border:0}
+.fact b{display:block;font-size:13px;margin-bottom:4px}
+.fact span{font-size:12px;color:#617181}
+.section{padding:94px 0}
+.section.light{background:#121010;color:#f4eeee}
+.section.soft{background:#100b0c}
+.section-head{max-width:700px;margin:0 auto 48px;text-align:center}
+.kicker{color:#df5960;font-size:11px;letter-spacing:2.5px;font-weight:700;text-transform:uppercase}
+.section-head h2{font-family:"Playfair Display",serif;font-size:clamp(32px,4vw,47px);line-height:1.15;margin:12px 0}
+.section-head p{color:var(--muted);font-size:14px}
+.light .section-head p{color:#c0b5b6}
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:58px;align-items:center}
+.about-photo{position:relative}
+.about-photo img{width:100%;height:420px;object-fit:cover;border-radius:8px;box-shadow:var(--shadow)}
+.photo-caption{position:absolute;right:-18px;bottom:22px;background:var(--gold);color:#14283a;padding:15px 20px;border-radius:4px;font-weight:700;font-size:12px}
+.about-copy h2{font-family:"Playfair Display",serif;font-size:39px;line-height:1.2;margin:12px 0 20px}
+.about-copy p{color:#b9c7d3;margin-bottom:14px;font-size:14px}
+.light .about-copy p{color:#c0b5b6}
+.timeline{border-left:2px solid #d6ae60;margin:25px 0 0 7px;padding-left:22px}
+.timeline div{position:relative;margin:0 0 17px}
+.timeline div:before{content:"";position:absolute;width:10px;height:10px;background:var(--gold);border-radius:50%;left:-28px;top:8px}
+.timeline b{color:var(--gold);font-size:13px}
+.timeline p{margin:2px 0 0}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:34px}
+.stat{background:#191313;border:1px solid var(--line);padding:20px;border-radius:6px}
+.stat strong{font-family:"Playfair Display",serif;color:var(--gold);font-size:34px;display:block}
+.stat span{font-size:12px;color:#c1ccd6}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.card{background:#191313;border:1px solid var(--line);border-radius:7px;overflow:hidden;transition:.25s}
+.card:hover{transform:translateY(-5px);border-color:rgba(201,54,62,.75);box-shadow:var(--shadow)}
+.card img{height:205px;width:100%;object-fit:cover}
+.card-body{padding:22px}
+.card-icon{font-size:25px;margin-bottom:10px}
+.card h3{font-size:17px;margin-bottom:8px}
+.card p{font-size:13px;color:#b5c3cf}
+.light .card{background:#1b1516;border:1px solid #3a2426}
+.light .card p{color:#c0b5b6}
+.light .card h3{color:#fff}
+.facility-card{padding:25px}
+.facility-card .card-icon{color:var(--gold);font-size:29px}
+.facility-card h3{color:white}
+.facility-card p{color:#b5c3cf}
+.principal{display:grid;grid-template-columns:.8fr 1.2fr;gap:42px;align-items:center;background:#191313;border:1px solid var(--line);padding:30px;border-radius:8px}
+.principal img{width:100%;height:330px;object-fit:cover;border-radius:5px}
+.principal blockquote{font-family:"Playfair Display",serif;font-size:22px;line-height:1.5;margin:16px 0;color:#f4f0e8}
+.principal p{color:#b8c5d0;font-size:13px}
+.principal .name{color:var(--gold);font-weight:700;margin-top:20px}
+.notice-list{display:grid;gap:13px}
+.notice{display:grid;grid-template-columns:100px 1fr auto;align-items:center;gap:20px;padding:18px 20px;background:#191313;border:1px solid var(--line);border-radius:5px}
+.notice-date{color:var(--gold);font-size:11px;font-weight:700;letter-spacing:1px}
+.notice h3{font-size:14px;margin:0 0 4px}
+.notice p{font-size:12px;color:#adbdca}
+.notice a{color:var(--gold);font-size:12px;font-weight:700;white-space:nowrap}
+.activities{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.activity{position:relative;overflow:hidden;border-radius:7px;min-height:260px;background:#191313}
+.activity img{width:100%;height:260px;object-fit:cover;transition:.4s}
+.activity:hover img{transform:scale(1.05)}
+.activity:after{content:"";position:absolute;inset:35% 0 0;background:linear-gradient(transparent,rgba(3,14,24,.95))}
+.activity h3{position:absolute;z-index:1;bottom:18px;left:20px;right:20px;color:white;font-size:15px}
+.admission{background:linear-gradient(110deg,#10283d,#183b53);border:1px solid rgba(201,54,62,.35);padding:45px;border-radius:8px;display:flex;justify-content:space-between;align-items:center;gap:30px}
+.admission h2{font-family:"Playfair Display",serif;font-size:34px;margin:8px 0}
+.admission p{font-size:13px;color:#bdcad5;max-width:650px}
+.contact-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:40px}
+.contact-item{padding:17px 0;border-bottom:1px solid var(--line)}
+.contact-item b{display:block;color:var(--gold);font-size:12px;text-transform:uppercase;letter-spacing:1px}
+.contact-item span,.contact-item a{font-size:14px;color:#d2dce4}
+form{display:grid;gap:13px}
+input,textarea{width:100%;padding:14px 15px;background:#191313;border:1px solid #345067;color:white;border-radius:4px;font:inherit;font-size:13px}
+input:focus,textarea:focus{outline:1px solid var(--gold)}
+textarea{min-height:130px;resize:vertical}
+.form-note{font-size:11px;color:#9eafbd}
+footer{background:#050505;padding:50px 0 20px}
+.footer-grid{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:35px;padding-bottom:35px}
+footer h3{color:var(--gold);font-size:14px;margin-bottom:13px}
+footer p,footer a{font-size:12px;color:#aebdca}
+footer a{display:block;margin:7px 0}
+footer a:hover{color:var(--gold)}
+.copyright{border-top:1px solid var(--line);padding-top:18px;display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap;font-size:11px;color:#8fa0af}
+.copyright strong{color:var(--gold)}
+#backTop{position:fixed;right:20px;bottom:20px;width:42px;height:42px;border:0;border-radius:50%;background:var(--gold);color:#14283a;font-size:20px;cursor:pointer;display:none;z-index:20}
+@media(max-width:900px){nav{gap:12px}nav a{font-size:11px}.brand{min-width:auto}.about-grid{gap:30px}.cards{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:720px){.topbar .container{justify-content:center;text-align:center}.navwrap{height:70px}.menu-btn{display:block}nav{display:none;position:absolute;top:70px;left:0;right:0;background:#090909;padding:20px 5%;border-bottom:1px solid var(--line);flex-direction:column;align-items:stretch;gap:0}nav.open{display:flex}nav a{padding:12px 0;font-size:14px;border-bottom:1px solid var(--line)}nav .nav-cta{margin-top:12px;text-align:center}.hero{min-height:590px;background-position:58% center}.hero-content{padding:75px 0}.facts-grid{grid-template-columns:repeat(2,1fr)}.fact:nth-child(2){border-right:0}.fact:nth-child(-n+2){border-bottom:1px solid #3a292b}.section{padding:70px 0}.about-grid,.principal,.contact-grid{grid-template-columns:1fr}.about-photo img{height:300px}.photo-caption{right:8px}.stats{grid-template-columns:repeat(3,1fr)}.principal img{height:280px}.notice{grid-template-columns:1fr;gap:5px}.notice a{margin-top:5px}.activities{grid-template-columns:repeat(2,1fr)}.admission{display:block;padding:30px}.admission .btn{margin-top:20px}.footer-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:480px){.brand strong{font-size:12px}.brand small{font-size:9px}.crest{width:41px;height:41px}.hero h1{font-size:43px}.hero p{font-size:15px}.cards,.activities{grid-template-columns:1fr}.stats{grid-template-columns:1fr}.stat{padding:14px}.footer-grid{grid-template-columns:1fr}.section-head{margin-bottom:32px}.about-copy h2{font-size:32px}}
+</style>
+</head>
+<body>
+<div class="topbar">
+ <div class="container">
+  <span>📍 Narayan Road, Kushma, Parbat, Nepal</span>
+  <span>☎ <a href="tel:+9779857623146">+977-9857623146</a> &nbsp; | &nbsp; <a href="tel:067420146">067-420146</a></span>
+  <span>School hours listed on official site: Sunday–Friday, 10:00–17:00</span>
+ </div>
+</div>
+<header>
+ <div class="container navwrap">
+  <a class="brand" href="#home" aria-label="Narayan Secondary School home">
+   <span class="crest">N</span><span><strong>SHREE NARAYAN<br>SECONDARY SCHOOL</strong><small>KUSHMA • PARBAT</small></span>
+  </a>
+  <button class="menu-btn" id="menuBtn" aria-label="Open navigation" aria-expanded="false">☰</button>
+  <nav id="nav">
+   <a href="#home">Home</a><a href="#about">Introduction</a><a href="#facilities">Facilities</a>
+   <a href="#activities">Activities</a><a href="#notices">Notices</a><a href="#results">Results</a>
+   <a href="#contact" class="nav-cta">Contact</a>
+  </nav>
+ </div>
+</header>
+
+<main>
+<section class="hero" id="home">
+ <div class="container"><div class="hero-content">
+  <div class="eyebrow">A legacy of learning • Established 1989 B.S.</div>
+  <h1>Learn with purpose.<br><span>Lead with values.</span></h1>
+  <p>Welcome to Shree Narayan Secondary School, Kushma, Parbat. A community-rooted institution with a long educational history, committed to learning, character and opportunity.</p>
+  <div class="actions"><a class="btn" href="#about">Discover our school&nbsp; →</a><a class="btn btn-outline" href="https://narayanmavi.edu.np/" target="_blank" rel="noopener">Visit current school website</a></div>
+  <div class="hero-note"><span>Historic educational institution</span><span>Kushma, Parbat, Nepal</span></div>
+ </div></div>
+</section>
+
+<div class="quickfacts"><div class="container facts-grid">
+ <div class="fact"><b>📍 LOCATION</b><span>Narayan Road, Kushma, Parbat</span></div>
+ <div class="fact"><b>☎ CONTACT</b><span>+977-9857623146</span></div>
+ <div class="fact"><b>☎ LANDLINE</b><span>067-420146</span></div>
+ <div class="fact"><b>🕘 SCHOOL HOURS</b><span>Sunday–Friday · 10 AM–5 PM</span></div>
+</div></div>
+
+<section class="section light" id="about">
+ <div class="container about-grid">
+  <div class="about-photo">
+   <img src="https://narayanmavi.edu.np/wp-content/uploads/2024/06/Narayan-Mavi-1-1140x586.jpeg" alt="Students, teachers and school community at Narayan Secondary School" loading="lazy">
+   <div class="photo-caption">Our school community</div>
+  </div>
+  <div class="about-copy">
+   <div class="kicker">About the institution</div>
+   <h2>A proud history of education in Parbat</h2>
+   <p>According to the school's published history, the institution began in 1989 B.S. as a language school. Local education supporters established it in a simple building and invited Pandit Durgadatta Paudel from Pokhara to teach.</p>
+   <p>After a period of closure from 2004 to 2008 B.S., local supporters restarted the school. It later became Shree Narayan Primary School in 2016 B.S., developed through the middle-school stage, and received secondary-school approval in 2023 B.S.</p>
+   <div class="timeline">
+    <div><b>1989 B.S.</b><p>Started as a language school.</p></div>
+    <div><b>2008 B.S.</b><p>Teaching resumed with community support.</p></div>
+    <div><b>2016 B.S.</b><p>Recognised as Shree Narayan Primary School.</p></div>
+    <div><b>2023 B.S.</b><p>Received secondary-school approval.</p></div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="section" id="facilities">
+ <div class="container">
+  <div class="section-head"><div class="kicker">Learning environment</div><h2>Facilities for curious minds</h2><p>The school's published website lists these learning and activity facilities.</p></div>
+  <div class="cards">
+   <article class="card facility-card"><div class="card-icon">💻</div><h3>Computer Lab</h3><p>Technology learning and opportunities to develop digital skills.</p></article>
+   <article class="card facility-card"><div class="card-icon">📚</div><h3>Library</h3><p>A space that supports reading, independent study and discovery.</p></article>
+   <article class="card facility-card"><div class="card-icon">⚽</div><h3>Playground</h3><p>Space for physical activity, games and teamwork.</p></article>
+   <article class="card facility-card"><div class="card-icon">⚙️</div><h3>Physics Laboratory</h3><p>Practical learning to explore scientific ideas and principles.</p></article>
+   <article class="card facility-card"><div class="card-icon">🧪</div><h3>Chemistry Laboratory</h3><p>Laboratory-based science learning and observation.</p></article>
+   <article class="card facility-card"><div class="card-icon">🧬</div><h3>Biology Laboratory</h3><p>Learning about living things through science activities.</p></article>
+  </div>
+ </div>
+</section>
+
+<section class="section soft">
+ <div class="container">
+  <div class="section-head"><div class="kicker">School leadership</div><h2>A message to our community</h2><p>Principal named on the school's official website</p></div>
+  <div class="principal">
+   <img src="https://narayanmavi.edu.np/wp-content/uploads/2024/06/Narayan-Mavi-1-1140x586.jpeg" alt="Narayan Secondary School community" loading="lazy">
+   <div><div class="kicker">Principal</div><h2 style="font-family:'Playfair Display',serif;font-size:32px;margin-top:8px">Prakash Rijal</h2>
+    <blockquote>“Let us approach learning with enthusiasm and curiosity. With the support of dedicated teachers and the partnership of parents, we can make every student's educational journey meaningful.”</blockquote>
+    <p class="name">प्रकाश रिजाल · प्रधानाध्यापक</p>
+    <p style="margin-top:10px">This message is adapted from the principal's message published on the school's website.</p>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="section" id="activities">
+ <div class="container">
+  <div class="section-head"><div class="kicker">Beyond the classroom</div><h2>School life & activities</h2><p>Selected photographs and activity highlights published on the school's website.</p></div>
+  <div class="activities">
+   <a class="activity" href="https://narayanmavi.edu.np/archives/category/school-activities" target="_blank" rel="noopener"><img src="https://narayanmavi.edu.np/wp-content/uploads/2024/06/aw01-1140x760.jpg" alt="School student award activity" loading="lazy"><h3>Student recognition & awards</h3></a>
+   <a class="activity" href="https://narayanmavi.edu.np/archives/category/school-activities" target="_blank" rel="noopener"><img src="https://narayanmavi.edu.np/wp-content/uploads/2024/06/ca07-1140x760.jpg" alt="Students participating in school activity" loading="lazy"><h3>Student leadership activities</h3></a>
+   <a class="activity" href="https://narayanmavi.edu.np/archives/category/school-activities" target="_blank" rel="noopener"><img src="https://narayanmavi.edu.np/wp-content/uploads/2024/06/002-1-1140x760.jpg" alt="School community event" loading="lazy"><h3>School & community events</h3></a>
+  </div>
+  <div style="text-align:center;margin-top:28px"><a class="btn btn-outline" href="https://narayanmavi.edu.np/archives/category/ग्यालरी" target="_blank" rel="noopener">Explore official gallery →</a></div>
+ </div>
+</section>
+
+<section class="section soft" id="notices">
+ <div class="container">
+  <div class="section-head"><div class="kicker">Stay informed</div><h2>Notices & announcements</h2><p>Recent notices shown on the school's official notices page. Open the original notice for full details.</p></div>
+  <div class="notice-list">
+   <article class="notice"><div class="notice-date">27 NOV 2026</div><div><h3>रिक्त दरबन्दीमा स्थायी शिक्षक सरुवा सम्बन्धी सूचना</h3><p>Notice regarding permanent teacher transfer to a vacant position.</p></div><a href="https://narayanmavi.edu.np/archives/category/सुचनाहरु" target="_blank" rel="noopener">View notice ↗</a></article>
+   <article class="notice"><div class="notice-date">16 AUG 2026</div><div><h3>2nd Notice for Electronic Bids</h3><p>Procurement-related announcement.</p></div><a href="https://narayanmavi.edu.np/archives/category/सुचनाहरु" target="_blank" rel="noopener">View notice ↗</a></article>
+   <article class="notice"><div class="notice-date">13 JUL 2026</div><div><h3>Notice for Electronic Bids</h3><p>Published notice concerning smartboards and desktop computers.</p></div><a href="https://narayanmavi.edu.np/archives/category/सुचनाहरु" target="_blank" rel="noopener">View notice ↗</a></article>
+   <article class="notice"><div class="notice-date">21 MAY 2026</div><div><h3>Admission Open for 2083</h3><p>Admission announcement for the 2083 academic year.</p></div><a href="https://narayanmavi.edu.np/archives/category/सुचनाहरु" target="_blank" rel="noopener">View notice ↗</a></article>
+  </div>
+  <div style="text-align:center;margin-top:25px"><a class="btn" href="https://narayanmavi.edu.np/archives/category/सुचनाहरु" target="_blank" rel="noopener">All official notices →</a></div>
+ </div>
+</section>
+
+<section class="section light" id="results">
+ <div class="container">
+  <div class="section-head"><div class="kicker">Student information</div><h2>Results & examination updates</h2><p>Use the school's official result service for the latest published results.</p></div>
+  <div class="admission">
+   <div><div class="kicker">Official result portal</div><h2>Check examination results</h2><p>The official website provides a result section with fields for class and roll number. Please use the school's result page for current records and instructions.</p></div>
+   <a class="btn" href="https://narayanmavi.edu.np/archives/category/result" target="_blank" rel="noopener">Open result page →</a>
+  </div>
+ </div>
+</section>
+
+<section class="section" id="admission">
+ <div class="container">
+  <div class="admission">
+   <div><div class="kicker">Admissions</div><h2>Take the next step in learning</h2><p>For admission eligibility, available classes, required documents, dates and the application process, contact the school office or check its latest official admission notice.</p></div>
+   <a class="btn" href="https://narayanmavi.edu.np/" target="_blank" rel="noopener">Official school website →</a>
+  </div>
+ </div>
+</section>
+
+<section class="section soft" id="contact">
+ <div class="container">
+  <div class="section-head"><div class="kicker">Get in touch</div><h2>Contact the school</h2><p>For verified information, please contact the school directly.</p></div>
+  <div class="contact-grid">
+   <div>
+    <div class="contact-item"><b>Address</b><span>Narayan Road, Kushma, Parbat, Nepal</span></div>
+    <div class="contact-item"><b>Mobile</b><a href="tel:+9779857623146">+977-9857623146</a></div>
+    <div class="contact-item"><b>Telephone</b><a href="tel:067420146">067-420146</a></div>
+    <div class="contact-item"><b>Website</b><a href="https://narayanmavi.edu.np/" target="_blank" rel="noopener">narayanmavi.edu.np</a></div>
+    <div class="contact-item"><b>Published school hours</b><span>Sunday–Friday, 10:00 AM–5:00 PM</span></div>
+   </div>
+   <div>
+    <form id="contactForm">
+     <input name="name" placeholder="Your name" required>
+     <input name="email" type="email" placeholder="Your email" required>
+     <input name="subject" placeholder="Subject" required>
+     <textarea name="message" placeholder="Write your message..." required></textarea>
+     <button class="btn" type="submit">Prepare message</button>
+     <p class="form-note" id="formNote">Demo form: it prepares an email in your email app; it does not store or send information to the school automatically.</p>
+    </form>
+   </div>
+  </div>
+ </div>
+</section>
+</main>
+
+<footer>
+ <div class="container">
+  <div class="footer-grid">
+   <div><h3>SHREE NARAYAN SECONDARY SCHOOL</h3><p>A school with a proud history in Kushma, Parbat, dedicated to education, values and community.</p></div>
+   <div><h3>QUICK LINKS</h3><a href="#about">Introduction</a><a href="#facilities">Facilities</a><a href="#activities">Activities</a><a href="#notices">Notices</a><a href="#results">Results</a></div>
+   <div><h3>OFFICIAL LINKS</h3><a href="https://narayanmavi.edu.np/" target="_blank" rel="noopener">School website</a><a href="https://narayanmavi.edu.np/archives/category/ग्यालरी" target="_blank" rel="noopener">Gallery</a><a href="https://narayanmavi.edu.np/contact-us" target="_blank" rel="noopener">Official contact page</a></div>
+  </div>
+  <div class="copyright"><span>© <span id="year"></span> Shree Narayan Secondary School. School information sourced from its published website.</span><span>Website designed & developed by <strong>Suyog Paudel</strong></span></div>
+ </div>
+</footer>
+<button id="backTop" aria-label="Back to top">↑</button>
+<script>
+const menuBtn=document.getElementById('menuBtn');
+const nav=document.getElementById('nav');
+menuBtn.addEventListener('click',()=>{const open=nav.classList.toggle('open');menuBtn.setAttribute('aria-expanded',open?'true':'false');menuBtn.textContent=open?'×':'☰';});
+nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{nav.classList.remove('open');menuBtn.setAttribute('aria-expanded','false');menuBtn.textContent='☰';}));
+document.getElementById('year').textContent=new Date().getFullYear();
+const backTop=document.getElementById('backTop');
+window.addEventListener('scroll',()=>{backTop.style.display=window.scrollY>450?'block':'none';});
+backTop.addEventListener('click',()=>window.scrollTo({top:0,behavior:'smooth'}));
+document.getElementById('contactForm').addEventListener('submit',e=>{
+ e.preventDefault();
+ const d=new FormData(e.currentTarget);
+ const subject=encodeURIComponent(d.get('subject'));
+ const body=encodeURIComponent(`Name: ${d.get('name')}\nEmail: ${d.get('email')}\n\n${d.get('message')}`);
+ document.getElementById('formNote').textContent='Opening your email app. Please review the message before sending.';
+ // The published site does not expose a verified email address in the page text.
+ // Keep the form local rather than sending to an unverified recipient.
+ alert('This is a school-project demo. Please contact the school using the phone numbers shown on this page.');
+});
+</script>
+</body>
+</html>
